@@ -1,0 +1,9 @@
+{
+  "name": "ADE",
+  "kind": "festival",
+  "aliases": [
+    "Amsterdam Dance Event"
+  ],
+  "color": "#FFFF00",
+  "source": "https://www.amsterdam-dance-event.nl/en/"
+}

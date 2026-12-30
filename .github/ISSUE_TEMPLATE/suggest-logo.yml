@@ -1,0 +1,28 @@
+name: Suggest a logo
+description: A festival or venue without a logo, or with an outdated one
+title: "Logo: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Festival or venue
+      description: The full name, with the city or country when several share it
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can the logo be found?
+      description: Preferably a page of the festival or venue itself
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: names
+    attributes:
+      label: Other names
+      description: Names or abbreviations also used for it
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?

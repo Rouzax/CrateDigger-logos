@@ -1,0 +1,17 @@
+name: Change or remove a logo
+description: For owners of a logo
+title: "Removal: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Which logo?
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What should happen?
+      description: Say whether to remove or replace it, and how you are connected to the festival or venue. This page is public, so leave out private contact details.
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+{
+  "name": "We Belong Here",
+  "kind": "festival",
+  "aliases": [],
+  "color": "#2EA3F2",
+  "source": "not recorded",
+  "editions": {
+    "miami": {
+      "name": "Miami",
+      "aliases": []
+    },
+    "tulum": {
+      "name": "Tulum",
+      "aliases": []
+    }
+  }
+}

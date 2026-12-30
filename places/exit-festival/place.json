@@ -1,0 +1,9 @@
+{
+  "name": "Exit Festival",
+  "kind": "festival",
+  "aliases": [
+    "EXIT"
+  ],
+  "color": "#ED1C24",
+  "source": "https://www.exitfest.org/en"
+}

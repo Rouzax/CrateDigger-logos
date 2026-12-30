@@ -1,0 +1,67 @@
+{
+  "name": "UMF",
+  "kind": "festival",
+  "aliases": [
+    "Ultra Music Festival",
+    "Ultra"
+  ],
+  "color": "#0693E3",
+  "source": "not recorded",
+  "editions": {
+    "miami": {
+      "name": "Miami",
+      "aliases": [
+        "Ultra Music Festival Miami"
+      ]
+    },
+    "europe": {
+      "name": "Europe",
+      "aliases": [
+        "Ultra Music Festival Europe",
+        "Ultra Europe"
+      ]
+    },
+    "japan": {
+      "name": "Japan",
+      "aliases": [
+        "Ultra Music Festival Japan",
+        "Ultra Japan"
+      ]
+    },
+    "mexico": {
+      "name": "Mexico",
+      "aliases": [
+        "Ultra Music Festival Mexico",
+        "Ultra Mexico"
+      ]
+    },
+    "korea": {
+      "name": "Korea",
+      "aliases": [
+        "Ultra Music Festival Korea",
+        "Ultra Korea"
+      ]
+    },
+    "singapore": {
+      "name": "Singapore",
+      "aliases": [
+        "Ultra Music Festival Singapore",
+        "Ultra Singapore"
+      ]
+    },
+    "south-africa": {
+      "name": "South Africa",
+      "aliases": [
+        "Ultra Music Festival South Africa",
+        "Ultra South Africa"
+      ]
+    },
+    "australia": {
+      "name": "Australia",
+      "aliases": [
+        "Ultra Music Festival Australia",
+        "Ultra Australia"
+      ]
+    }
+  }
+}

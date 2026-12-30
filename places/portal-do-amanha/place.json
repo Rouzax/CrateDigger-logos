@@ -1,0 +1,9 @@
+{
+  "name": "Portal do Amanhã",
+  "kind": "event",
+  "aliases": [
+    "Portal do Amanhã, Parque Villa-Lobos São Paulo"
+  ],
+  "color": "#F79C30",
+  "source": "https://portaldoamanha.tomorrowlandbrasil.com/"
+}

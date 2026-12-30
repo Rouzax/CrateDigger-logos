@@ -1,0 +1,25 @@
+{
+  "name": "Dreamstate",
+  "kind": "festival",
+  "aliases": [],
+  "color": "#1C99D8",
+  "source": "not recorded",
+  "editions": {
+    "socal": {
+      "name": "SoCal",
+      "aliases": []
+    },
+    "europe": {
+      "name": "Europe",
+      "aliases": []
+    },
+    "australia": {
+      "name": "Australia",
+      "aliases": []
+    },
+    "mexico": {
+      "name": "Mexico",
+      "aliases": []
+    }
+  }
+}

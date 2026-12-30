@@ -1,0 +1,322 @@
+{
+  "[UNVRS] Ibiza": {
+    "aliases": [
+      "UNVRS Ibiza",
+      "[UNVRS]",
+      "UNVRS"
+    ],
+    "color": "#FD780A"
+  },
+  "ADE": {
+    "aliases": [
+      "Amsterdam Dance Event"
+    ],
+    "color": "#FFFF00"
+  },
+  "Alexandra Palace London": {
+    "aliases": [
+      "Alexandra Palace"
+    ],
+    "color": "#F090BF"
+  },
+  "AMF": {
+    "aliases": [
+      "Amsterdam Music Festival"
+    ],
+    "color": "#EA0000"
+  },
+  "ASOT": {
+    "aliases": [
+      "A State Of Trance Festival",
+      "A State Of Trance"
+    ],
+    "color": "#E63312"
+  },
+  "Atomium Open Air": {
+    "color": "#D9D9D9"
+  },
+  "Awakenings": {
+    "aliases": [
+      "Awakenings Festival"
+    ],
+    "color": "#F25200"
+  },
+  "Balaton Sound": {
+    "color": "#B9FF96"
+  },
+  "Bay Oval Park": {
+    "aliases": [
+      "Bay Oval"
+    ],
+    "color": "#2E9E73"
+  },
+  "Coachella": {
+    "aliases": [
+      "Coachella Festival"
+    ],
+    "color": "#F5EBDB"
+  },
+  "Cocoricò": {
+    "aliases": [
+      "Cocorico",
+      "Cocorico Riccione",
+      "Cocoricò Riccione"
+    ],
+    "color": "#68B42D"
+  },
+  "Creamfields": {
+    "color": "#F5006E"
+  },
+  "Dance Valley": {
+    "aliases": [
+      "Dance Valley Festival"
+    ],
+    "color": "#F5A500"
+  },
+  "Decibel Outdoor": {
+    "aliases": [
+      "Decibel Outdoor Festival"
+    ],
+    "color": "#E6007E"
+  },
+  "Defqon.1": {
+    "aliases": [
+      "Defqon.1 Weekend Festival",
+      "Defqon 1"
+    ],
+    "color": "#C1272D"
+  },
+  "Dreamstate": {
+    "color": "#1C99D8",
+    "editions": {
+      "SoCal": {},
+      "Europe": {},
+      "Australia": {},
+      "Mexico": {}
+    }
+  },
+  "EDC": {
+    "aliases": [
+      "Electric Daisy Carnival"
+    ],
+    "color": "#ED3895",
+    "editions": {
+      "Las Vegas": {
+        "aliases": [
+          "Electric Daisy Carnival Las Vegas"
+        ]
+      }
+    }
+  },
+  "Electric Zoo": {
+    "aliases": [
+      "EZoo"
+    ],
+    "color": "#F54739"
+  },
+  "Exit Festival": {
+    "aliases": [
+      "EXIT"
+    ],
+    "color": "#ED1C24"
+  },
+  "Fuji Rock Festival": {
+    "aliases": [
+      "Fuji Rock"
+    ],
+    "color": "#E8563A"
+  },
+  "Glastonbury": {
+    "aliases": [
+      "Glastonbury Festival"
+    ],
+    "color": "#F0A02C"
+  },
+  "Head Trip": {
+    "aliases": [
+      "Head Trip Festival"
+    ],
+    "color": "#D9D9D9"
+  },
+  "Lab54": {
+    "aliases": [
+      "Lab54 London"
+    ],
+    "color": "#D9D9D9"
+  },
+  "Laroc Club": {
+    "aliases": [
+      "Laroc Club Sao Paulo",
+      "Laroc Club São Paulo"
+    ],
+    "color": "#33058D"
+  },
+  "Lofi Amsterdam": {
+    "color": "#D9D9D9"
+  },
+  "Lollapalooza": {
+    "color": "#F15A31"
+  },
+  "Magazine London": {
+    "color": "#D9D9D9"
+  },
+  "Movistar Arena": {
+    "aliases": [
+      "Movistar Arena Santiago"
+    ],
+    "color": "#019DF4"
+  },
+  "Mysteryland": {
+    "color": "#FFFF7B"
+  },
+  "Nature One": {
+    "color": "#4A78D0"
+  },
+  "Parookaville": {
+    "color": "#FFCC00"
+  },
+  "Pinkpop": {
+    "aliases": [
+      "Pinkpop Festival"
+    ],
+    "color": "#FF8DF9"
+  },
+  "Portal do Amanhã": {
+    "aliases": [
+      "Portal do Amanhã, Parque Villa-Lobos São Paulo"
+    ],
+    "color": "#F79C30"
+  },
+  "Red Rocks": {
+    "aliases": [
+      "Red Rocks Amphitheatre"
+    ],
+    "color": "#C0392B"
+  },
+  "Sensation": {
+    "color": "#D9D9D9"
+  },
+  "Sziget": {
+    "aliases": [
+      "Sziget Festival"
+    ],
+    "color": "#E4002B"
+  },
+  "The Coffee Party": {
+    "aliases": [
+      "The Coffee Party, Stackt Market, Toronto"
+    ],
+    "color": "#FF2B29"
+  },
+  "Tomorrowland": {
+    "aliases": [
+      "TML",
+      "Tomorrowland Weekend 1",
+      "Tomorrowland Weekend 2"
+    ],
+    "color": "#9B1B5A",
+    "editions": {
+      "Brasil": {
+        "aliases": [
+          "Tomorrowland Brazil"
+        ],
+        "color": "#2A9D8F"
+      },
+      "Thailand": {
+        "color": "#D4A017"
+      },
+      "Winter": {
+        "color": "#5B9BD5"
+      },
+      "Around The World": {}
+    }
+  },
+  "Touquet Music Beach": {
+    "aliases": [
+      "Touquet Music Beach Festival"
+    ],
+    "color": "#E54D8C"
+  },
+  "TRNSMT": {
+    "aliases": [
+      "TRNSMT Festival",
+      "Mainstage, TRNSMT Festival"
+    ],
+    "color": "#9953EE"
+  },
+  "UMF": {
+    "aliases": [
+      "Ultra Music Festival",
+      "Ultra"
+    ],
+    "color": "#0693E3",
+    "editions": {
+      "Miami": {
+        "aliases": [
+          "Ultra Music Festival Miami"
+        ]
+      },
+      "Europe": {
+        "aliases": [
+          "Ultra Music Festival Europe",
+          "Ultra Europe"
+        ]
+      },
+      "Japan": {
+        "aliases": [
+          "Ultra Music Festival Japan",
+          "Ultra Japan"
+        ]
+      },
+      "Mexico": {
+        "aliases": [
+          "Ultra Music Festival Mexico",
+          "Ultra Mexico"
+        ]
+      },
+      "Korea": {
+        "aliases": [
+          "Ultra Music Festival Korea",
+          "Ultra Korea"
+        ]
+      },
+      "Singapore": {
+        "aliases": [
+          "Ultra Music Festival Singapore",
+          "Ultra Singapore"
+        ]
+      },
+      "South Africa": {
+        "aliases": [
+          "Ultra Music Festival South Africa",
+          "Ultra South Africa"
+        ]
+      },
+      "Australia": {
+        "aliases": [
+          "Ultra Music Festival Australia",
+          "Ultra Australia"
+        ]
+      }
+    }
+  },
+  "Untold": {
+    "aliases": [
+      "Untold Festival"
+    ],
+    "color": "#57C5F7"
+  },
+  "We Belong Here": {
+    "color": "#2EA3F2",
+    "editions": {
+      "Miami": {},
+      "Tulum": {}
+    }
+  },
+  "World Club Dome": {
+    "aliases": [
+      "BigCityBeats World Club Dome"
+    ],
+    "color": "#E3FF55"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Glastonbury",
+  "kind": "festival",
+  "aliases": [
+    "Glastonbury Festival"
+  ],
+  "color": "#F0A02C",
+  "source": "https://www.glastonburyfestivals.co.uk/"
+}

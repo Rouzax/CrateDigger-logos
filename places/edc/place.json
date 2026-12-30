@@ -1,0 +1,17 @@
+{
+  "name": "EDC",
+  "kind": "festival",
+  "aliases": [
+    "Electric Daisy Carnival"
+  ],
+  "color": "#ED3895",
+  "editions": {
+    "las-vegas": {
+      "name": "Las Vegas",
+      "aliases": [
+        "Electric Daisy Carnival Las Vegas"
+      ],
+      "source": "not recorded"
+    }
+  }
+}

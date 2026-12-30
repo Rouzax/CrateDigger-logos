@@ -1,0 +1,36 @@
+{
+  "name": "Tomorrowland",
+  "kind": "festival",
+  "aliases": [
+    "TML",
+    "Tomorrowland Weekend 1",
+    "Tomorrowland Weekend 2"
+  ],
+  "color": "#9B1B5A",
+  "source": "not recorded",
+  "editions": {
+    "brasil": {
+      "name": "Brasil",
+      "aliases": [
+        "Tomorrowland Brazil"
+      ],
+      "color": "#2A9D8F",
+      "source": "not recorded"
+    },
+    "thailand": {
+      "name": "Thailand",
+      "aliases": [],
+      "color": "#D4A017"
+    },
+    "winter": {
+      "name": "Winter",
+      "aliases": [],
+      "color": "#5B9BD5",
+      "source": "not recorded"
+    },
+    "around-the-world": {
+      "name": "Around The World",
+      "aliases": []
+    }
+  }
+}

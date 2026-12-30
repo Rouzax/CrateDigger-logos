@@ -1,0 +1,824 @@
+{
+ "schema": 1,
+ "places": [
+  {
+   "name": "ADE",
+   "kind": "festival",
+   "aliases": [
+    "Amsterdam Dance Event"
+   ],
+   "color": "#FFFF00",
+   "logo": {
+    "path": "places/ade/logo.png",
+    "sha256": "6cf0844fba6f82ff5f87428473a7e9ecff6d388033142a7c33d6c8cea768c427",
+    "bytes": 16857,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Alexandra Palace London",
+   "kind": "venue",
+   "aliases": [
+    "Alexandra Palace"
+   ],
+   "color": "#F090BF",
+   "logo": {
+    "path": "places/alexandra-palace-london/logo.png",
+    "sha256": "fe414d55c8963f564885108cac30c4b6f9e75c25b5bba8ab05d7a542f5e30df1",
+    "bytes": 72715,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "AMF",
+   "kind": "festival",
+   "aliases": [
+    "Amsterdam Music Festival"
+   ],
+   "color": "#EA0000",
+   "logo": {
+    "path": "places/amf/logo.png",
+    "sha256": "2e355f323993777805bd49b66a5d12a9007235fc301270445ba31b2da88f51c5",
+    "bytes": 21199,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "ASOT",
+   "kind": "festival",
+   "aliases": [
+    "A State Of Trance Festival",
+    "A State Of Trance"
+   ],
+   "color": "#E63312",
+   "logo": {
+    "path": "places/asot/logo.png",
+    "sha256": "d053ba824dc3ebe301e72f3087433ec26d767b75801dedd22739379e966be2cc",
+    "bytes": 13045,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Atomium Open Air",
+   "kind": "event",
+   "aliases": [],
+   "color": "#D9D9D9",
+   "logo": null,
+   "editions": []
+  },
+  {
+   "name": "Awakenings",
+   "kind": "festival",
+   "aliases": [
+    "Awakenings Festival"
+   ],
+   "color": "#F25200",
+   "logo": {
+    "path": "places/awakenings/logo.png",
+    "sha256": "53cd24030ca492c47b39355e5de0448ae8827b685c6156eaf93f895b4bc88599",
+    "bytes": 21367,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Balaton Sound",
+   "kind": "festival",
+   "aliases": [],
+   "color": "#B9FF96",
+   "logo": {
+    "path": "places/balaton-sound/logo.png",
+    "sha256": "99ad0a33c6b46a86b1893573fa07c7173a6e18af4771b4ee7b93d6e4acf5f280",
+    "bytes": 49397,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Bay Oval Park",
+   "kind": "venue",
+   "aliases": [
+    "Bay Oval"
+   ],
+   "color": "#2E9E73",
+   "logo": {
+    "path": "places/bay-oval-park/logo.png",
+    "sha256": "016609337642ad7abd302e5f93402715b800525f5839aef56e38fbd2afb8b4e7",
+    "bytes": 108873,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Coachella",
+   "kind": "festival",
+   "aliases": [
+    "Coachella Festival"
+   ],
+   "color": "#F5EBDB",
+   "logo": {
+    "path": "places/coachella/logo.png",
+    "sha256": "af73fd2cdcfe474b15658ee696aa6c487067ff89d9d2f1789fce2e3c6e0282cf",
+    "bytes": 407491,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Cocoricò",
+   "kind": "venue",
+   "aliases": [
+    "Cocorico",
+    "Cocorico Riccione",
+    "Cocoricò Riccione"
+   ],
+   "color": "#68B42D",
+   "logo": {
+    "path": "places/cocorico/logo.png",
+    "sha256": "064465872359374711456a67282101cb405e012a0772c74ec961a3998ce124c2",
+    "bytes": 63778,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Creamfields",
+   "kind": "festival",
+   "aliases": [],
+   "color": "#F5006E",
+   "logo": {
+    "path": "places/creamfields/logo.png",
+    "sha256": "57696bca911f42d6099dbd12cd932bb0f0ba1457f88b0def810035bc796ddcb8",
+    "bytes": 120117,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Dance Valley",
+   "kind": "festival",
+   "aliases": [
+    "Dance Valley Festival"
+   ],
+   "color": "#F5A500",
+   "logo": {
+    "path": "places/dance-valley/logo.png",
+    "sha256": "9cfa62b271325c1e89a8b01576ca12d06b34597528060ed4d380201c6c04e420",
+    "bytes": 142047,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Decibel Outdoor",
+   "kind": "festival",
+   "aliases": [
+    "Decibel Outdoor Festival"
+   ],
+   "color": "#E6007E",
+   "logo": null,
+   "editions": []
+  },
+  {
+   "name": "Defqon.1",
+   "kind": "festival",
+   "aliases": [
+    "Defqon.1 Weekend Festival",
+    "Defqon 1"
+   ],
+   "color": "#C1272D",
+   "logo": {
+    "path": "places/defqon-1/logo.png",
+    "sha256": "a47fd0a6f5145c4f0686dfb4045830214e0689b554795160bea4f2aadd97c8d9",
+    "bytes": 32147,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Dreamstate",
+   "kind": "festival",
+   "aliases": [],
+   "color": "#1C99D8",
+   "logo": {
+    "path": "places/dreamstate/logo.png",
+    "sha256": "3e0cb0d05bf23f0c669516a2cce14c7969e1e8700683363f282650163e12794f",
+    "bytes": 367491,
+    "width": 550,
+    "height": 550
+   },
+   "editions": [
+    {
+     "name": "SoCal",
+     "aliases": [],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Europe",
+     "aliases": [],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Australia",
+     "aliases": [],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [],
+     "color": null,
+     "logo": null
+    }
+   ]
+  },
+  {
+   "name": "EDC",
+   "kind": "festival",
+   "aliases": [
+    "Electric Daisy Carnival"
+   ],
+   "color": "#ED3895",
+   "logo": null,
+   "editions": [
+    {
+     "name": "Las Vegas",
+     "aliases": [
+      "Electric Daisy Carnival Las Vegas"
+     ],
+     "color": null,
+     "logo": {
+      "path": "places/edc/las-vegas/logo.png",
+      "sha256": "3f18219db90131d9f35c0fef7e823d08c1547e4237a05f394017f13f38a2f443",
+      "bytes": 592294,
+      "width": 550,
+      "height": 550
+     }
+    }
+   ]
+  },
+  {
+   "name": "Electric Zoo",
+   "kind": "festival",
+   "aliases": [
+    "EZoo"
+   ],
+   "color": "#F54739",
+   "logo": null,
+   "editions": []
+  },
+  {
+   "name": "Exit Festival",
+   "kind": "festival",
+   "aliases": [
+    "EXIT"
+   ],
+   "color": "#ED1C24",
+   "logo": {
+    "path": "places/exit-festival/logo.png",
+    "sha256": "c54d5ae197bc2904652c5c66774fa1cc3249d2b304fc028f710efa660f588969",
+    "bytes": 13654,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Fuji Rock Festival",
+   "kind": "festival",
+   "aliases": [
+    "Fuji Rock"
+   ],
+   "color": "#E8563A",
+   "logo": {
+    "path": "places/fuji-rock-festival/logo.png",
+    "sha256": "f6a014987c307d838a4d9eb8c6a2802ae09eaadaa9f604c4e3632350ee70d328",
+    "bytes": 432654,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Glastonbury",
+   "kind": "festival",
+   "aliases": [
+    "Glastonbury Festival"
+   ],
+   "color": "#F0A02C",
+   "logo": {
+    "path": "places/glastonbury/logo.png",
+    "sha256": "082ed8134ccf8f8e8722e64bee4c3bbc427d7eb7fa477f8db2f0438c4b5a1152",
+    "bytes": 21351,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Head Trip",
+   "kind": "festival",
+   "aliases": [
+    "Head Trip Festival"
+   ],
+   "color": "#D9D9D9",
+   "logo": {
+    "path": "places/head-trip/logo.png",
+    "sha256": "c1910584c254b206ccd9461c25352e13c197d1a926f7e4f67c8883d8e8b3cc52",
+    "bytes": 26861,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Lab54",
+   "kind": "event",
+   "aliases": [
+    "Lab54 London"
+   ],
+   "color": "#D9D9D9",
+   "logo": {
+    "path": "places/lab54/logo.png",
+    "sha256": "4a716acdcb376b84978ec8ea4ea5a08d0ed039f7cbe0a30dccfd3b4ece6894f8",
+    "bytes": 13787,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Laroc Club",
+   "kind": "venue",
+   "aliases": [
+    "Laroc Club Sao Paulo",
+    "Laroc Club São Paulo"
+   ],
+   "color": "#33058D",
+   "logo": {
+    "path": "places/laroc-club/logo.png",
+    "sha256": "c3ed464e384b03268c2971e57a9a305273d688f2a6e32916789f367554890f2d",
+    "bytes": 38662,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Lofi Amsterdam",
+   "kind": "venue",
+   "aliases": [],
+   "color": "#D9D9D9",
+   "logo": {
+    "path": "places/lofi-amsterdam/logo.png",
+    "sha256": "f8b28e40618b1b705593dfcde91f660d60a97e5d108a926f03479eec96010cce",
+    "bytes": 22311,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Lollapalooza",
+   "kind": "festival",
+   "aliases": [],
+   "color": "#F15A31",
+   "logo": {
+    "path": "places/lollapalooza/logo.png",
+    "sha256": "4469b17031c5720a72085ca09a11f58afea3e3f4fa82ef137380dc79d7eb8a13",
+    "bytes": 38379,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Magazine London",
+   "kind": "venue",
+   "aliases": [],
+   "color": "#D9D9D9",
+   "logo": {
+    "path": "places/magazine-london/logo.png",
+    "sha256": "317ea5121351c0ba7eca84989f8ea0a38f95103ebb8b234a0287511ba6f2f462",
+    "bytes": 20122,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Movistar Arena",
+   "kind": "venue",
+   "aliases": [
+    "Movistar Arena Santiago"
+   ],
+   "color": "#019DF4",
+   "logo": {
+    "path": "places/movistar-arena/logo.png",
+    "sha256": "3d8feff3a6b4e6695e3602da5fe2204735aa6c90d2bda1ae37167a4e87473b4f",
+    "bytes": 35232,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Mysteryland",
+   "kind": "festival",
+   "aliases": [],
+   "color": "#FFFF7B",
+   "logo": {
+    "path": "places/mysteryland/logo.png",
+    "sha256": "540809586285bc9651e38a15b901f6fe63374990c8b963dfddf83b5365608266",
+    "bytes": 130458,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Nature One",
+   "kind": "festival",
+   "aliases": [],
+   "color": "#4A78D0",
+   "logo": {
+    "path": "places/nature-one/logo.png",
+    "sha256": "cd622cfbef07fe979737ecea129121ea27ffc702363db8bebe94a592e8f3892e",
+    "bytes": 92792,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Parookaville",
+   "kind": "festival",
+   "aliases": [],
+   "color": "#FFCC00",
+   "logo": {
+    "path": "places/parookaville/logo.png",
+    "sha256": "144a1f0dbb0b1fc03a777d493a81b3b2d059148c949dfc9cd6cf9d1e087ebcbd",
+    "bytes": 43338,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Pinkpop",
+   "kind": "festival",
+   "aliases": [
+    "Pinkpop Festival"
+   ],
+   "color": "#FF8DF9",
+   "logo": {
+    "path": "places/pinkpop/logo.png",
+    "sha256": "5dd2aa9a989f79a902b857fb5e56f64bbc93795e8bfe16adf5e95b78e246de3e",
+    "bytes": 32721,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Portal do Amanhã",
+   "kind": "event",
+   "aliases": [
+    "Portal do Amanhã, Parque Villa-Lobos São Paulo"
+   ],
+   "color": "#F79C30",
+   "logo": {
+    "path": "places/portal-do-amanha/logo.png",
+    "sha256": "d9e6f9925d51589e4f6ebb521b4eb8cf8fb6cad810e863d2b86596f1c6fd498e",
+    "bytes": 24748,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Red Rocks",
+   "kind": "venue",
+   "aliases": [
+    "Red Rocks Amphitheatre"
+   ],
+   "color": "#C0392B",
+   "logo": null,
+   "editions": []
+  },
+  {
+   "name": "Sensation",
+   "kind": "festival",
+   "aliases": [],
+   "color": "#D9D9D9",
+   "logo": null,
+   "editions": []
+  },
+  {
+   "name": "Sziget",
+   "kind": "festival",
+   "aliases": [
+    "Sziget Festival"
+   ],
+   "color": "#E4002B",
+   "logo": {
+    "path": "places/sziget/logo.png",
+    "sha256": "2c4344d090363d50ed273ed72db149aec56782a93c0aaee9ff25f6ac06df498f",
+    "bytes": 52234,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "The Coffee Party",
+   "kind": "event",
+   "aliases": [
+    "The Coffee Party, Stackt Market, Toronto"
+   ],
+   "color": "#FF2B29",
+   "logo": {
+    "path": "places/the-coffee-party/logo.png",
+    "sha256": "430a7c3b4fb7c1306ec4bb37ce6136694c2ef7e16909010ccadd18bf5427732d",
+    "bytes": 14955,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "Tomorrowland",
+   "kind": "festival",
+   "aliases": [
+    "TML",
+    "Tomorrowland Weekend 1",
+    "Tomorrowland Weekend 2"
+   ],
+   "color": "#9B1B5A",
+   "logo": {
+    "path": "places/tomorrowland/logo.png",
+    "sha256": "5e85b2df56e2784d96bb6924c1338107565874967d56698ba8b146b1339e49b3",
+    "bytes": 405402,
+    "width": 550,
+    "height": 550
+   },
+   "editions": [
+    {
+     "name": "Brasil",
+     "aliases": [
+      "Tomorrowland Brazil"
+     ],
+     "color": "#2A9D8F",
+     "logo": {
+      "path": "places/tomorrowland/brasil/logo.png",
+      "sha256": "8c917f9cf6b0bd53d9f0fbd2a9d6abe9b338dda02504c17604e91742a2653224",
+      "bytes": 543394,
+      "width": 550,
+      "height": 550
+     }
+    },
+    {
+     "name": "Thailand",
+     "aliases": [],
+     "color": "#D4A017",
+     "logo": null
+    },
+    {
+     "name": "Winter",
+     "aliases": [],
+     "color": "#5B9BD5",
+     "logo": {
+      "path": "places/tomorrowland/winter/logo.png",
+      "sha256": "5e9ac9cec9f6ca3afa2f06f8fdf16082d784f8d0beed043b4d6b2ff0d4356837",
+      "bytes": 639016,
+      "width": 550,
+      "height": 550
+     }
+    },
+    {
+     "name": "Around The World",
+     "aliases": [],
+     "color": null,
+     "logo": null
+    }
+   ]
+  },
+  {
+   "name": "Touquet Music Beach",
+   "kind": "festival",
+   "aliases": [
+    "Touquet Music Beach Festival"
+   ],
+   "color": "#E54D8C",
+   "logo": {
+    "path": "places/touquet-music-beach/logo.png",
+    "sha256": "10cf58ac3ca26d051a10eb0e3b696cc327c68f9ac87ed3f39df6562d45940204",
+    "bytes": 27051,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "TRNSMT",
+   "kind": "festival",
+   "aliases": [
+    "TRNSMT Festival",
+    "Mainstage, TRNSMT Festival"
+   ],
+   "color": "#9953EE",
+   "logo": {
+    "path": "places/trnsmt/logo.png",
+    "sha256": "95a6540c3d2e8272ee74cf851bb641880f567ba493972607c1701eeb587da775",
+    "bytes": 33540,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "UMF",
+   "kind": "festival",
+   "aliases": [
+    "Ultra Music Festival",
+    "Ultra"
+   ],
+   "color": "#0693E3",
+   "logo": {
+    "path": "places/umf/logo.png",
+    "sha256": "56a981f84c474ac9e686ced6eacb1e14e776c836aa718d2b0628cbf176387905",
+    "bytes": 415507,
+    "width": 550,
+    "height": 550
+   },
+   "editions": [
+    {
+     "name": "Miami",
+     "aliases": [
+      "Ultra Music Festival Miami"
+     ],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Europe",
+     "aliases": [
+      "Ultra Music Festival Europe",
+      "Ultra Europe"
+     ],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Japan",
+     "aliases": [
+      "Ultra Music Festival Japan",
+      "Ultra Japan"
+     ],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Ultra Music Festival Mexico",
+      "Ultra Mexico"
+     ],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Korea",
+     "aliases": [
+      "Ultra Music Festival Korea",
+      "Ultra Korea"
+     ],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Singapore",
+     "aliases": [
+      "Ultra Music Festival Singapore",
+      "Ultra Singapore"
+     ],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "South Africa",
+     "aliases": [
+      "Ultra Music Festival South Africa",
+      "Ultra South Africa"
+     ],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Australia",
+     "aliases": [
+      "Ultra Music Festival Australia",
+      "Ultra Australia"
+     ],
+     "color": null,
+     "logo": null
+    }
+   ]
+  },
+  {
+   "name": "Untold",
+   "kind": "festival",
+   "aliases": [
+    "Untold Festival"
+   ],
+   "color": "#57C5F7",
+   "logo": {
+    "path": "places/untold/logo.png",
+    "sha256": "744d96eeb10660ffdae8a33c7e29a5096b7c57bcc2cdb074b0625b46c480e36c",
+    "bytes": 17587,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "[UNVRS] Ibiza",
+   "kind": "venue",
+   "aliases": [
+    "UNVRS Ibiza",
+    "[UNVRS]",
+    "UNVRS"
+   ],
+   "color": "#FD780A",
+   "logo": {
+    "path": "places/unvrs-ibiza/logo.png",
+    "sha256": "278ff227fe5e552c11215d60826da1a12fd4dd875f5d0ee7f0bf034e21c36c41",
+    "bytes": 301097,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  },
+  {
+   "name": "We Belong Here",
+   "kind": "festival",
+   "aliases": [],
+   "color": "#2EA3F2",
+   "logo": {
+    "path": "places/we-belong-here/logo.png",
+    "sha256": "6954fe082aa74dfeb274b946b3ea64adcff96789d95f94470fca22bd25eef360",
+    "bytes": 80628,
+    "width": 550,
+    "height": 550
+   },
+   "editions": [
+    {
+     "name": "Miami",
+     "aliases": [],
+     "color": null,
+     "logo": null
+    },
+    {
+     "name": "Tulum",
+     "aliases": [],
+     "color": null,
+     "logo": null
+    }
+   ]
+  },
+  {
+   "name": "World Club Dome",
+   "kind": "festival",
+   "aliases": [
+    "BigCityBeats World Club Dome"
+   ],
+   "color": "#E3FF55",
+   "logo": {
+    "path": "places/world-club-dome/logo.png",
+    "sha256": "f5d4e5688dcebfe279ca7c40459c195f845fd91f1ab51aeae836eda3f27ff078",
+    "bytes": 52495,
+    "width": 550,
+    "height": 550
+   },
+   "editions": []
+  }
+ ]
+}
