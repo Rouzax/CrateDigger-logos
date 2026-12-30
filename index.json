@@ -520,8 +520,14 @@
    "aliases": [
     "Red Rocks Amphitheatre"
    ],
-   "color": "#C0392B",
-   "logo": null,
+   "color": "#CD202C",
+   "logo": {
+    "path": "places/red-rocks/logo.png",
+    "sha256": "9faf3d7e84ef7aeae34535ce2d9a91f466172872644846f1f2c5edd67b2331e0",
+    "bytes": 46356,
+    "width": 550,
+    "height": 550
+   },
    "editions": []
   },
   {

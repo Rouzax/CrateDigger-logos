@@ -41,7 +41,7 @@ Made by `scripts/build_index.py`. The logos belong to their owners, see the [REA
 | <img src="places/parookaville/logo.png" width="120" alt=""> | Parookaville | #FFCC00 |  |
 | <img src="places/pinkpop/logo.png" width="120" alt=""> | Pinkpop | #FF8DF9 | Pinkpop Festival |
 | <img src="places/portal-do-amanha/logo.png" width="120" alt=""> | Portal do Amanhã | #F79C30 | Portal do Amanhã, Parque Villa-Lobos São Paulo |
-| none yet | Red Rocks | #C0392B | Red Rocks Amphitheatre |
+| <img src="places/red-rocks/logo.png" width="120" alt=""> | Red Rocks | #CD202C | Red Rocks Amphitheatre |
 | none yet | Sensation | #D9D9D9 |  |
 | <img src="places/sziget/logo.png" width="120" alt=""> | Sziget | #E4002B | Sziget Festival |
 | <img src="places/the-coffee-party/logo.png" width="120" alt=""> | The Coffee Party | #FF2B29 | The Coffee Party, Stackt Market, Toronto |
