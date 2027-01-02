@@ -47,7 +47,7 @@ Made by `scripts/build_index.py`. The logos belong to their owners, see the [REA
 | <img src="places/the-coffee-party/logo.png" width="120" alt=""> | The Coffee Party | #FF2B29 | The Coffee Party, Stackt Market, Toronto |
 | <img src="places/tomorrowland/logo.png" width="120" alt=""> | Tomorrowland | #9B1B5A | TML, Tomorrowland Weekend 1, Tomorrowland Weekend 2 |
 | <img src="places/tomorrowland/brasil/logo.png" width="120" alt=""> | Tomorrowland Brasil | #2A9D8F | Tomorrowland Brazil |
-| as Tomorrowland | Tomorrowland Thailand | #D4A017 |  |
+| <img src="places/tomorrowland/thailand/logo.png" width="120" alt=""> | Tomorrowland Thailand | #D4A017 |  |
 | <img src="places/tomorrowland/winter/logo.png" width="120" alt=""> | Tomorrowland Winter | #5B9BD5 |  |
 | as Tomorrowland | Tomorrowland Around The World |  |  |
 | <img src="places/touquet-music-beach/logo.png" width="120" alt=""> | Touquet Music Beach | #E54D8C | Touquet Music Beach Festival |

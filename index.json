@@ -605,7 +605,13 @@
      "name": "Thailand",
      "aliases": [],
      "color": "#D4A017",
-     "logo": null
+     "logo": {
+      "path": "places/tomorrowland/thailand/logo.png",
+      "sha256": "4494b04112913821820c31b8cacce73edcdfe5c583ae030aeca8e44546c3000f",
+      "bytes": 55326,
+      "width": 550,
+      "height": 550
+     }
     },
     {
      "name": "Winter",

@@ -20,7 +20,8 @@
     "thailand": {
       "name": "Thailand",
       "aliases": [],
-      "color": "#D4A017"
+      "color": "#D4A017",
+      "source": "https://thailand.tomorrowland.com/"
     },
     "winter": {
       "name": "Winter",
