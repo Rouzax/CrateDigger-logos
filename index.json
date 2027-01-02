@@ -691,7 +691,13 @@
       "Ultra Europe"
      ],
      "color": null,
-     "logo": null
+     "logo": {
+      "path": "places/umf/europe/logo.png",
+      "sha256": "7508e5149485339c7d8272bc0aa2d24e35f25780ac7a7d0dec705676dcdb624b",
+      "bytes": 35700,
+      "width": 550,
+      "height": 550
+     }
     },
     {
      "name": "Japan",
@@ -700,7 +706,13 @@
       "Ultra Japan"
      ],
      "color": null,
-     "logo": null
+     "logo": {
+      "path": "places/umf/japan/logo.png",
+      "sha256": "f5fed02bd3376414ccbbeb7a5622cfbe1103c768454c7fe2a64a6fdfeb2ecaec",
+      "bytes": 35368,
+      "width": 550,
+      "height": 550
+     }
     },
     {
      "name": "Mexico",
@@ -709,7 +721,13 @@
       "Ultra Mexico"
      ],
      "color": null,
-     "logo": null
+     "logo": {
+      "path": "places/umf/mexico/logo.png",
+      "sha256": "0c95a9de3cc7eaad240dc7723ddddfeab85eab3cadc9436ea954385d5407fc93",
+      "bytes": 38660,
+      "width": 550,
+      "height": 550
+     }
     },
     {
      "name": "Korea",
@@ -718,7 +736,13 @@
       "Ultra Korea"
      ],
      "color": null,
-     "logo": null
+     "logo": {
+      "path": "places/umf/korea/logo.png",
+      "sha256": "830362b0282b8a149d937a0b5879a0c5c8a76558d470e60471e7f04a07b0c3af",
+      "bytes": 36330,
+      "width": 550,
+      "height": 550
+     }
     },
     {
      "name": "Singapore",
@@ -727,7 +751,13 @@
       "Ultra Singapore"
      ],
      "color": null,
-     "logo": null
+     "logo": {
+      "path": "places/umf/singapore/logo.png",
+      "sha256": "c869fa4084370a5b74561d6b748f5b555322404c7c4f95a5b2af59325a7065f2",
+      "bytes": 40671,
+      "width": 550,
+      "height": 550
+     }
     },
     {
      "name": "South Africa",
@@ -736,7 +766,13 @@
       "Ultra South Africa"
      ],
      "color": null,
-     "logo": null
+     "logo": {
+      "path": "places/umf/south-africa/logo.png",
+      "sha256": "efac4c6c8d79bb874620cef8bd0abedfed5c56f7387ad0c3d57de78cc83e6249",
+      "bytes": 40304,
+      "width": 550,
+      "height": 550
+     }
     },
     {
      "name": "Australia",
@@ -745,7 +781,13 @@
       "Ultra Australia"
      ],
      "color": null,
-     "logo": null
+     "logo": {
+      "path": "places/umf/australia/logo.png",
+      "sha256": "d3aae7ff17af3106363f702f7d157e1625a1d509c9c4801703cdba670549e486",
+      "bytes": 39029,
+      "width": 550,
+      "height": 550
+     }
     }
    ]
   },

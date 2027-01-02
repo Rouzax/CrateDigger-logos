@@ -54,13 +54,13 @@ Made by `scripts/build_index.py`. The logos belong to their owners, see the [REA
 | <img src="places/trnsmt/logo.png" width="120" alt=""> | TRNSMT | #9953EE | TRNSMT Festival, Mainstage, TRNSMT Festival |
 | <img src="places/umf/logo.png" width="120" alt=""> | UMF | #0693E3 | Ultra Music Festival, Ultra |
 | as UMF | UMF Miami |  | Ultra Music Festival Miami |
-| as UMF | UMF Europe |  | Ultra Music Festival Europe, Ultra Europe |
-| as UMF | UMF Japan |  | Ultra Music Festival Japan, Ultra Japan |
-| as UMF | UMF Mexico |  | Ultra Music Festival Mexico, Ultra Mexico |
-| as UMF | UMF Korea |  | Ultra Music Festival Korea, Ultra Korea |
-| as UMF | UMF Singapore |  | Ultra Music Festival Singapore, Ultra Singapore |
-| as UMF | UMF South Africa |  | Ultra Music Festival South Africa, Ultra South Africa |
-| as UMF | UMF Australia |  | Ultra Music Festival Australia, Ultra Australia |
+| <img src="places/umf/europe/logo.png" width="120" alt=""> | UMF Europe |  | Ultra Music Festival Europe, Ultra Europe |
+| <img src="places/umf/japan/logo.png" width="120" alt=""> | UMF Japan |  | Ultra Music Festival Japan, Ultra Japan |
+| <img src="places/umf/mexico/logo.png" width="120" alt=""> | UMF Mexico |  | Ultra Music Festival Mexico, Ultra Mexico |
+| <img src="places/umf/korea/logo.png" width="120" alt=""> | UMF Korea |  | Ultra Music Festival Korea, Ultra Korea |
+| <img src="places/umf/singapore/logo.png" width="120" alt=""> | UMF Singapore |  | Ultra Music Festival Singapore, Ultra Singapore |
+| <img src="places/umf/south-africa/logo.png" width="120" alt=""> | UMF South Africa |  | Ultra Music Festival South Africa, Ultra South Africa |
+| <img src="places/umf/australia/logo.png" width="120" alt=""> | UMF Australia |  | Ultra Music Festival Australia, Ultra Australia |
 | <img src="places/untold/logo.png" width="120" alt=""> | Untold | #57C5F7 | Untold Festival |
 | <img src="places/unvrs-ibiza/logo.png" width="120" alt=""> | [UNVRS] Ibiza | #FD780A | UNVRS Ibiza, [UNVRS], UNVRS |
 | <img src="places/we-belong-here/logo.png" width="120" alt=""> | We Belong Here | #2EA3F2 |  |

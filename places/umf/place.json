@@ -19,49 +19,56 @@
       "aliases": [
         "Ultra Music Festival Europe",
         "Ultra Europe"
-      ]
+      ],
+      "source": "https://mjb7fzbh9yu24bzq.public.blob.vercel-storage.com/ultra-europe.png"
     },
     "japan": {
       "name": "Japan",
       "aliases": [
         "Ultra Music Festival Japan",
         "Ultra Japan"
-      ]
+      ],
+      "source": "https://umfworldwide.com/wp-content/uploads/2015/09/ultra-japan.png"
     },
     "mexico": {
       "name": "Mexico",
       "aliases": [
         "Ultra Music Festival Mexico",
         "Ultra Mexico"
-      ]
+      ],
+      "source": "https://umfworldwide.com/wp-content/uploads/2015/10/ultra-mexico.png"
     },
     "korea": {
       "name": "Korea",
       "aliases": [
         "Ultra Music Festival Korea",
         "Ultra Korea"
-      ]
+      ],
+      "source": "https://umfworldwide.com/wp-content/uploads/2015/06/ultra-korea.png"
     },
     "singapore": {
       "name": "Singapore",
       "aliases": [
         "Ultra Music Festival Singapore",
         "Ultra Singapore"
-      ]
+      ],
+      "source": "https://umfworldwide.com/wp-content/uploads/2015/06/ultra-singapore.png"
     },
     "south-africa": {
       "name": "South Africa",
       "aliases": [
         "Ultra Music Festival South Africa",
         "Ultra South Africa"
-      ]
+      ],
+      "source": "https://mjb7fzbh9yu24bzq.public.blob.vercel-storage.com/ultra-south-africa.png"
     },
     "australia": {
       "name": "Australia",
       "aliases": [
         "Ultra Music Festival Australia",
         "Ultra Australia"
-      ]
+      ],
+      "source": "https://umfworldwide.com/wp-content/uploads/2010/03/australia-logo-2.png"
     }
   }
 }
